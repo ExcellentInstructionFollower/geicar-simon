@@ -24,14 +24,16 @@ Pour lancer la détection :
 
   Terminal 3 (pi) : 
   ssh pi@10.105.1.168 
+  source ~/ros2_ws/install/setup.bash
   ros2 topic list (affiche les topic)
   ros2 topic echo /nom_du_topic
 
 
 
 
+ ssh -X -J pi@10.105.1.168 pi@geicar
+ python3 ~/motion_gui.py
 
-  camera_dev/launch_detection.sh
 
 Pour afficher un topic (exemple topic /detected_motion)
   ssh -J pi@10.105.1.168 jetson@192.168.1.10
