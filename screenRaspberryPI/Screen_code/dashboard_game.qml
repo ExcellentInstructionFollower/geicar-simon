@@ -5,10 +5,10 @@ import QtQuick.Window 2.15
 
 ApplicationWindow {
     visible: true
-    visibility: Window.Maximized
+    visibility: Window.FullScreen
     //width: 800
     //height: 480
-    title: backend.motd // "Car Dashboard"
+    title: "Game Dashboard" // "Car Dashboard"
     color: "#2c3e50"
 
     RowLayout {
