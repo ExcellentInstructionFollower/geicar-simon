@@ -61,12 +61,14 @@ ApplicationWindow {
                 color: {
                     if (backend.gameState === "Deactivated") {
                         return "#34495e";
+                    } else if (backend.gameState === "Wave when you are ready to begin") {
+                        return '#788cdc';
                     } else if (backend.gameState === "Oops, it looks like you didn't do the right moves... ") {
                         return '#c02121';
                     } else if (backend.gameState === "Follow the car's movement's !") {
                         return '#d66e28';
                     } else if (backend.gameState === "Now do the same moves as the car") {
-                        return '#5354c5';
+                        return '#2a2dd4';
                     } else if (backend.gameState === "Good job ! Can you do it again with one more move ?") {
                         return '#15bd31';
                     } else {
@@ -131,13 +133,4 @@ ApplicationWindow {
         }
     }
 
-    Text {
-        text: backend.motd
-        anchors.right: parent.right
-        anchors.bottom: parent.bottom
-        anchors.margins: 8
-        color: "#7f8c8d"
-        font.pixelSize: 14
-        opacity: 0.6
-    }
 }

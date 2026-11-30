@@ -2,10 +2,6 @@ import sys
 import time
 import zmq
 import signal
-import json
-import requests
-import websockets
-import asyncio
 from html import unescape
 from threading import Thread
 
@@ -98,7 +94,9 @@ class DashboardBackend(QObject):
         self.followinStateChanged.emit()
 
     def gstate_to_str(self,state):
-        if state == 1:
+        if state == 0:
+            return "Wave when you are ready to begin"
+        elif state == 1:
             return "Follow the car's movement's !"
         elif state == 2:
             return "Now do the same moves as the car"
