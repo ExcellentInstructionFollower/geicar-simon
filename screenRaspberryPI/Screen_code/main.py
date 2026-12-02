@@ -95,15 +95,15 @@ class DashboardBackend(QObject):
 
     def gstate_to_str(self,state):
         if state == 0:
-            return "Wave when you are ready to begin"
+            return "Wave to start"
         elif state == 1:
-            return "Follow the car's movement's !"
+            return "Pay attention"
         elif state == 2:
-            return "Now do the same moves as the car"
+            return "Repeat the car's moves"
         elif state == 3:
-            return "Good job ! Can you do it again with one more move ?"
+            return "Good job ! Now do one more"
         elif state == 4:
-            return "Oops, it looks like you didn't do the right moves... "
+            return "Wrong moves ! Try again"
         else:
             print(f"[WARN] unknown following state received: {state}")
             return "Unknown state"

@@ -61,15 +61,15 @@ ApplicationWindow {
                 color: {
                     if (backend.gameState === "Deactivated") {
                         return "#34495e";
-                    } else if (backend.gameState === "Wave when you are ready to begin") {
+                    } else if (backend.gameState === "Wave to start") {
                         return '#788cdc';
-                    } else if (backend.gameState === "Oops, it looks like you didn't do the right moves... ") {
+                    } else if (backend.gameState === "Wrong moves ! Try again") {
                         return '#c02121';
-                    } else if (backend.gameState === "Follow the car's movement's !") {
+                    } else if (backend.gameState === "Pay attention") {
                         return '#d66e28';
-                    } else if (backend.gameState === "Now do the same moves as the car") {
+                    } else if (backend.gameState === "Repeat the car's moves") {
                         return '#2a2dd4';
-                    } else if (backend.gameState === "Good job ! Can you do it again with one more move ?") {
+                    } else if (backend.gameState === "Good job ! Now do one more") {
                         return '#15bd31';
                     } else {
                         return '#9d2bc0'; // Error
@@ -81,7 +81,7 @@ ApplicationWindow {
                     id: text_field
                     text: backend.gameState
                     color: "white"
-                    font.pixelSize: 60
+                    font.pixelSize: 180
                     Layout.alignment: Qt.AlignHCenter
                     wrapMode: Text.WordWrap
                     width: parent.width
